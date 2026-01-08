@@ -1,0 +1,17 @@
+import { FC } from 'react';
+
+interface IconMailProps {
+    className?: string;
+    fill?: boolean;
+}
+
+const PersonalSvg: FC<IconMailProps> = ({ className }) => {
+    return (
+        <>
+            <svg className={className} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3.75 3.75H10.5V10.5H3.75V3.75ZM3.75 13.5H10.5V20.25H3.75V13.5ZM13.5 13.5H20.25V20.25H13.5V13.5ZM13.5 3.75H20.25V10.5H13.5V3.75Z" stroke="currentColor" strokeLinejoin="round" />
+            </svg>
+        </>
+    );
+};
+export default PersonalSvg;
